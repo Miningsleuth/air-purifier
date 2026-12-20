@@ -3,7 +3,7 @@ title: "Smart Home Air Purifier"
 github: "https://github.com/Miningsleuth/air-purifier"
 description: "This is an air purifier that will be able to be controlled through my existing Home Assistant. It will filter everything well with a HEPA filter to keep air clean, and will keep track of air quality. I am making this for multiple reasons. The first is that I have never had a project like this before, and I want to be able to learn to code something like this and wire it up, as well as design my own model that will work with an air purifier. I also want to learn more about air quality, different pressures and voltages and fans. My final reason for choosing this project to do is that I find that when I get sick, it is worse if my room has allergens in or near it, and dust is a big problem. I hope this can help me out a bit. "
 created_at: "2026-11-13"
-total_time: "8h"
+total_time: "8h 36m"
 ---
 
 # November 17, 2026: Began designing and researching components
@@ -111,3 +111,14 @@ Timelapse: https://lapse.hackclub.com/timelapse/zPZTqO5gsV-D
 Timelapse: https://lapse.hackclub.com/timelapse/04ZpG3fCQEea
 
 **Total time spent: 2h 30m**
+
+# December 20, 2026 (entry 2): Finding cheaper components
+<!-- fabricate:entry 7040 -->
+
+My final step I planned prior to my second ship was to re-attempt finding cheaper components, and do final changes and update everything on my GitHub. It surprised me how much there was to do. I re-checked all of my components and it was very frustrating. Almost all the component prices had changed, meaning that I had to adjust everything including screenshots. The other issue with this as in this world, prices are not going to get cheaper (in most cases). So unfortunately, during my research for cheaper components, I found my current ones getting more expensive. However, my reviewer turned out to be correct about the power supply. I hadn't believed I would be able to find one for cheaper, and I did considerably. The one I found was around $30NZD cheaper. Unfortunately, this becomes less of a big deal once I factor in the raised prices, but it's good either way. I have finalised the README, and double checked everything, and am ready for my ship. 
+![](https://fabricate.hackclub-assets.com/143575a386235cfbc296a84f67216ddb5c90fa72d5ba26c92faf57c614f51b14/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/ff5661968e2613eb97a7169bc3dd1524d80e12212a8728257227c45eedff2ae6/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/9c_4nL28j3A7
+
+**Total time spent: 36m**
