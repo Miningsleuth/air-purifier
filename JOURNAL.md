@@ -3,7 +3,7 @@ title: "Smart Home Air Purifier"
 github: "https://github.com/Miningsleuth/air-purifier"
 description: "This is an air purifier that will be able to be controlled through my existing Home Assistant. It will filter everything well with a HEPA filter to keep air clean, and will keep track of air quality. I am making this for multiple reasons. The first is that I have never had a project like this before, and I want to be able to learn to code something like this and wire it up, as well as design my own model that will work with an air purifier. I also want to learn more about air quality, different pressures and voltages and fans. My final reason for choosing this project to do is that I find that when I get sick, it is worse if my room has allergens in or near it, and dust is a big problem. I hope this can help me out a bit. "
 created_at: "2026-11-13"
-total_time: "4h 12m"
+total_time: "8h"
 ---
 
 # November 17, 2026: Began designing and researching components
@@ -74,3 +74,40 @@ I have added a new device to ESPHome Device builder to develop my yaml prior to 
 Timelapse: https://lapse.hackclub.com/timelapse/GB0caSlogZc0
 
 **Total time spent: 30m**
+
+# November 21, 2026 (entry 5): Added key electronic components to model
+<!-- fabricate:entry 3566 -->
+
+As I prepared for shipping, I realised I needed the assembled design in a STEP file with the electronics. So, I added the sensor, fan, microcontroller, and relay to the design. Other component are being soldered on separately to a stripboard that I can't model or are wires. 
+![](https://fabricate.hackclub-assets.com/a4bd735f0571e26fb9f619f44f4f22304aac54963bd47e75189bbd78e7827f74/image-png/image.png)
+
+Now, I am prepared for my first attempt at a ship!
+
+Timelapse: https://lapse.hackclub.com/timelapse/XlHTaJ5mNJwj
+
+**Total time spent: 18m**
+
+# December 9, 2026: Starting to improve the design
+<!-- fabricate:entry 5542 -->
+
+My first ship was rejected for a few reasons, the main ones being that I need to make it look more like a product that could be sold, and that the components I source need to be cheaper. I have now tried to work on making the air purifier look better. I am going to render it in blender to improve it even more so. I have added a name onto the design at 1mm thick, fixed some fastenings, and added a grate to the front where the filtered air will pass through. I got good feedback from my first reviewer, and I appreciated it as it will make my final product better. They told me to have a look at existing air purifiers. Adding a grate at the front was a very common one for safety and just making it look better. I struggled a lot with it for the simple reason that I am very bad with linear patterns in Onshape!
+![](https://fabricate.hackclub-assets.com/695923d9a8c646b30a844bdcec460a73a8b9f3f4cf56483092420694e096c111/image-png/image.png)
+![](https://fabricate.hackclub-assets.com/d1a1979e45c2a1c8c39de3c1d089fe0e8cb62d75f14273c466464104a75339d0/image-png/image.png)
+
+Timelapse: https://lapse.hackclub.com/timelapse/WlbSfduO1m4l
+
+**Total time spent: 1h**
+
+# December 20, 2026: Finished design improvements and render
+<!-- fabricate:entry 7036 -->
+
+I have done research into what air purifiers normally look like to try and get mine close to what should work. I have done final design improvements in that regard, and designed an animation in render. I am frustrated with myself as I kept forgetting to start the lapse as I always do when I am enjoying something. I have found during this process that I like making Blender animations as it is my first time properly doing so out of school. I attempted to animate the fan and the button being pressed, and saved it as a video and GIF that I will put on my README, etc.
+
+![](https://fabricate.hackclub-assets.com/57d5c053ffc657a2775af878027495febeb65108e74dc760dddaf8a6a53f8f34/image-gif/animation.gif)
+
+Timelapse: https://lapse.hackclub.com/timelapse/ycuV-gmJhfxK
+Timelapse: https://lapse.hackclub.com/timelapse/VxBxF3uC0K59
+Timelapse: https://lapse.hackclub.com/timelapse/zPZTqO5gsV-D
+Timelapse: https://lapse.hackclub.com/timelapse/04ZpG3fCQEea
+
+**Total time spent: 2h 30m**
